@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Government of Los Angeles County</title>
+<meta name="description" content="Portal usług urzędowych Government of Los Angeles County (roleplay): rejestracja firm, dokumenty, licencje i status zgłoszeń.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="rp-banner">Portal fikcyjny na potrzeby serwera roleplay. Nie jest oficjalną stroną Hrabstwa Los Angeles. Podawaj wyłącznie dane swojej postaci (IC).</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#c9a227" stroke="#fff" stroke-width="2"/><circle cx="24" cy="24" r="17" fill="#10264a"/><path fill="#c9a227" d="M24 11l3.6 7.6 8.4 1.1-6.1 5.8 1.5 8.3L24 29.7 16.6 33.8l1.5-8.3L12 19.7l8.4-1.1z"/></svg>
+      <span class="brand-text"><strong>Government of Los Angeles County</strong><small>Official Services Portal (RP)</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" type="button">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
+      <a href="index.html" class="active">Home</a>
+      <a href="business-registration.html">Business Registration</a>
+      <a href="id-documents.html">ID Documents</a>
+      <a href="licenses-permits.html">Licenses &amp; Permits</a>
+      <a href="status.html">Application Status</a>
+      <a href="contact.html">Complaints &amp; Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="config-warning" id="config-warning" hidden>Strona nie jest jeszcze połączona z bazą danych. Uzupełnij plik js/config.js (instrukcja w README).</div>
+<main>
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">Welcome</p>
+    <h1>Online Services for Los Angeles County</h1>
+    <p class="lead">Załatwiaj sprawy urzędowe bez wychodzenia z gry. Zarejestruj firmę, złóż wniosek o dokument lub licencję i sprawdzaj status zgłoszenia na bieżąco.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="business-registration.html">Zarejestruj firmę</a>
+      <a class="btn btn-ghost" href="status.html">Sprawdź status wniosku</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <p class="eyebrow">Services</p>
+      <h2>Our Services</h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#127970;</div>
+        <h3>Business Registration</h3>
+        <p>Zarejestruj swoją firmę w hrabstwie. Wypełnij krótki formularz, a urzędnik rozpatrzy zgłoszenie.</p>
+        <a class="more" href="business-registration.html">Złóż wniosek &rarr;</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#129706;</div>
+        <h3>ID Documents</h3>
+        <p>Dowód osobisty, prawo jazdy, wymiana lub aktualizacja danych w dokumentach postaci.</p>
+        <a class="more" href="id-documents.html">Złóż wniosek &rarr;</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#128220;</div>
+        <h3>Licenses &amp; Permits</h3>
+        <p>Licencje działalności, pozwolenia na budowę, organizację wydarzeń, broń oraz rejestracja pojazdów.</p>
+        <a class="more" href="licenses-permits.html">Złóż wniosek &rarr;</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#128269;</div>
+        <h3>Application Status</h3>
+        <p>Wpisz numer zgłoszenia i zobacz, czy wniosek jest w trakcie rozpatrywania, zatwierdzony czy odrzucony.</p>
+        <a class="more" href="status.html">Sprawdź status &rarr;</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">&#9993;</div>
+        <h3>Complaints &amp; Contact</h3>
+        <p>Masz pytanie, sugestię albo skargę? Napisz do urzędu, a odpowiemy tak szybko, jak to możliwe.</p>
+        <a class="more" href="contact.html">Napisz do nas &rarr;</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-title">
+      <p class="eyebrow">Process</p>
+      <h2>How It Works</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Złóż wniosek</h3><p>Wybierz usługę i wypełnij formularz danymi swojej postaci.</p></div>
+      <div class="step"><h3>Zapisz numer</h3><p>Po wysłaniu dostaniesz unikalny numer zgłoszenia. Zachowaj go.</p></div>
+      <div class="step"><h3>Śledź status</h3><p>Wpisz numer w zakładce Application Status i sprawdzaj decyzję urzędnika.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="quick-status">
+      <h2>Check Your Application</h2>
+      <p>Masz już numer zgłoszenia? Sprawdź go od razu.</p>
+      <form action="status.html" method="get">
+        <input type="text" name="ref" placeholder="np. LAGOV-2026-0001-A3F9" aria-label="Numer zgłoszenia" required>
+        <button class="btn btn-primary" type="submit">Sprawdź</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Government of Los Angeles County</strong>
+      <p>Roleplay Portal. Projekt fikcyjny, stworzony na potrzeby serwera Roblox ER:LC. Wszystkie dane dotyczą postaci, nie prawdziwych osób.</p>
+    </div>
+    <div class="footer-links">
+      <a href="status.html">Application Status</a>
+      <a href="contact.html">Contact</a>
+      <a href="staff.html">Staff Login</a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

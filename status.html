@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application Status | Government of Los Angeles County</title>
+<meta name="description" content="Sprawdź status swojego zgłoszenia w urzędzie hrabstwa Los Angeles (roleplay).">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="rp-banner">Portal fikcyjny na potrzeby serwera roleplay. Nie jest oficjalną stroną Hrabstwa Los Angeles. Podawaj wyłącznie dane swojej postaci (IC).</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#c9a227" stroke="#fff" stroke-width="2"/><circle cx="24" cy="24" r="17" fill="#10264a"/><path fill="#c9a227" d="M24 11l3.6 7.6 8.4 1.1-6.1 5.8 1.5 8.3L24 29.7 16.6 33.8l1.5-8.3L12 19.7l8.4-1.1z"/></svg>
+      <span class="brand-text"><strong>Government of Los Angeles County</strong><small>Official Services Portal (RP)</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" type="button">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
+      <a href="index.html">Home</a>
+      <a href="business-registration.html">Business Registration</a>
+      <a href="id-documents.html">ID Documents</a>
+      <a href="licenses-permits.html">Licenses &amp; Permits</a>
+      <a href="status.html" class="active">Application Status</a>
+      <a href="contact.html">Complaints &amp; Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="config-warning" id="config-warning" hidden>Strona nie jest jeszcze połączona z bazą danych. Uzupełnij plik js/config.js (instrukcja w README).</div>
+<main>
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Tracking</p>
+    <h1>Application Status</h1>
+    <p class="lead">Wpisz numer zgłoszenia, który otrzymałeś po złożeniu wniosku, aby zobaczyć aktualny status i ewentualny komentarz urzędnika.</p>
+  </div>
+</section>
+<section class="container narrow">
+  <form class="form-card" id="status-form">
+    <div class="field">
+      <label for="ref">Numer zgłoszenia</label>
+      <input id="ref" type="text" name="ref" placeholder="np. LAGOV-2026-0001-A3F9" maxlength="40" required autocomplete="off">
+      <p class="help">Numer wpisz w całości, razem z końcówką po ostatnim myślniku.</p>
+    </div>
+    <button class="btn btn-primary" type="submit">Sprawdź status</button>
+  </form>
+  <div id="status-result" aria-live="polite"></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Government of Los Angeles County</strong>
+      <p>Roleplay Portal. Projekt fikcyjny, stworzony na potrzeby serwera Roblox ER:LC. Wszystkie dane dotyczą postaci, nie prawdziwych osób.</p>
+    </div>
+    <div class="footer-links">
+      <a href="status.html">Application Status</a>
+      <a href="contact.html">Contact</a>
+      <a href="staff.html">Staff Login</a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/status.js"></script>
+</body>
+</html>

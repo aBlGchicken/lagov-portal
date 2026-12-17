@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Registration | Government of Los Angeles County</title>
+<meta name="description" content="Rejestracja firmy w hrabstwie Los Angeles (roleplay).">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="rp-banner">Portal fikcyjny na potrzeby serwera roleplay. Nie jest oficjalną stroną Hrabstwa Los Angeles. Podawaj wyłącznie dane swojej postaci (IC).</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#c9a227" stroke="#fff" stroke-width="2"/><circle cx="24" cy="24" r="17" fill="#10264a"/><path fill="#c9a227" d="M24 11l3.6 7.6 8.4 1.1-6.1 5.8 1.5 8.3L24 29.7 16.6 33.8l1.5-8.3L12 19.7l8.4-1.1z"/></svg>
+      <span class="brand-text"><strong>Government of Los Angeles County</strong><small>Official Services Portal (RP)</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" type="button">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja">
+      <a href="index.html">Home</a>
+      <a href="business-registration.html" class="active">Business Registration</a>
+      <a href="id-documents.html">ID Documents</a>
+      <a href="licenses-permits.html">Licenses &amp; Permits</a>
+      <a href="status.html">Application Status</a>
+      <a href="contact.html">Complaints &amp; Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="config-warning" id="config-warning" hidden>Strona nie jest jeszcze połączona z bazą danych. Uzupełnij plik js/config.js (instrukcja w README).</div>
+<main>
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Services</p>
+    <h1>Business Registration</h1>
+    <p class="lead">Zarejestruj swoją firmę w hrabstwie. Po złożeniu wniosku dostaniesz numer zgłoszenia, którym sprawdzisz decyzję urzędnika.</p>
+  </div>
+</section>
+<section class="container narrow">
+  <div class="notice">Wypełniaj wniosek danymi swojej postaci (IC), a nie prawdziwymi danymi osobowymi. Pola oznaczone gwiazdką są wymagane.</div>
+  <div class="form-error" id="form-error" hidden></div>
+  <form class="form-card" id="app-form" data-type="business" novalidate>
+    <div class="row"><div class="field"><label for="business_name">Nazwa firmy <span class="req">*</span></label><input id="business_name" type="text" name="business_name" data-label="Nazwa firmy" maxlength="120" placeholder="np. Eagle Construction" required></div><div class="field"><label for="business_type">Rodzaj działalności <span class="req">*</span></label><select id="business_type" name="business_type" data-label="Rodzaj działalności" required><option value="">Wybierz...</option><option>Budownictwo</option><option>Gastronomia</option><option>Handel detaliczny</option><option>Usługi motoryzacyjne</option><option>Usługi medyczne</option><option>Transport i logistyka</option><option>Rozrywka i media</option><option>Usługi finansowe</option><option>Inna</option></select></div></div>
+    <div class="row"><div class="field"><label for="applicant_name">Właściciel (imię i nazwisko postaci) <span class="req">*</span></label><input id="applicant_name" type="text" name="applicant_name" data-label="Właściciel (imię i nazwisko postaci)" maxlength="120" placeholder="np. Walter Hayes" required></div><div class="field"><label for="contact">Nick Discord lub Roblox <span class="req">*</span></label><input id="contact" type="text" name="contact" data-label="Nick Discord lub Roblox" maxlength="120" placeholder="np. nick#0000 lub nazwa Roblox" required></div></div>
+    <div class="row"><div class="field"><label for="address">Adres siedziby (IC) <span class="req">*</span></label><input id="address" type="text" name="address" data-label="Adres siedziby" maxlength="120" placeholder="np. 1200 Sunset Blvd, Los Angeles" required></div><div class="field"><label for="employees">Planowana liczba pracowników <span class="req">*</span></label><select id="employees" name="employees" data-label="Liczba pracowników" required><option value="">Wybierz...</option><option>1-5</option><option>6-15</option><option>16-30</option><option>Powyżej 30</option></select></div></div>
+    <div class="field"><label for="description">Opis działalności <span class="req">*</span></label><textarea id="description" name="description" data-label="Opis działalności" rows="5" maxlength="1500" placeholder="Czym zajmuje się firma, jakie usługi lub produkty oferuje, jak będzie działać w grze." required></textarea></div>
+    <div class="field check"><label><input type="checkbox" name="agree" data-label="Oświadczenie" required> Oświadczam, że podane dane dotyczą mojej postaci i są zgodne z regulaminem serwera.</label></div>
+    <div class="hp" aria-hidden="true"><label>Nie wypełniaj tego pola<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn btn-primary" type="submit">Złóż wniosek o rejestrację firmy</button>
+  </form>
+  <div class="result" id="result" hidden>
+    <h2>Wniosek został złożony</h2>
+    <p>Twój numer zgłoszenia:</p>
+    <div class="ref-box"><code id="ref-value"></code><button type="button" class="btn btn-ghost" id="copy-ref">Kopiuj</button></div>
+    <p>Zapisz ten numer. Dzięki niemu w zakładce Application Status sprawdzisz, na jakim etapie jest Twój wniosek.</p>
+    <a class="btn btn-primary" id="status-link" href="status.html">Sprawdź status</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Government of Los Angeles County</strong>
+      <p>Roleplay Portal. Projekt fikcyjny, stworzony na potrzeby serwera Roblox ER:LC. Wszystkie dane dotyczą postaci, nie prawdziwych osób.</p>
+    </div>
+    <div class="footer-links">
+      <a href="status.html">Application Status</a>
+      <a href="contact.html">Contact</a>
+      <a href="staff.html">Staff Login</a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>
